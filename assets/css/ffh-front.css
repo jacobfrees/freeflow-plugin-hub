@@ -1,0 +1,49 @@
+/* FreeFlow Plugin Hub - front-end */
+.ffh-grid {
+  --ffh-accent: #7c5cff;
+  --ffh-muted: #9a93b8;
+  --ffh-border: rgba(124, 92, 255, .22);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.ffh-grid__title { margin: 0 0 .5rem; }
+.ffh-card {
+  border: 1px solid var(--ffh-border);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  background: rgba(124, 92, 255, .04);
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.ffh-card:hover { border-color: var(--ffh-accent); transform: translateY(-2px); }
+.ffh-card__name { font-size: 1.12rem; font-weight: 700; }
+.ffh-card__version { font-size: .8rem; color: var(--ffh-muted); }
+.ffh-card__desc { font-size: .92rem; line-height: 1.5; flex: 1; }
+.ffh-card__actions { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .5rem; }
+
+.ffh-btn {
+  display: inline-flex; align-items: center; gap: .4rem;
+  background: var(--ffh-accent); color: #fff !important;
+  border: none; border-radius: 8px;
+  padding: .55rem 1rem; cursor: pointer;
+  font: inherit; font-weight: 600; text-decoration: none;
+  transition: filter .15s ease;
+}
+.ffh-btn:hover { filter: brightness(1.1); }
+a.ffh-btn { background: rgba(124, 92, 255, .12); color: var(--ffh-accent) !important; }
+a.ffh-btn.ffh-btn--primary, .ffh-card .ffh-btn:last-child { background: var(--ffh-accent); color: #fff !important; }
+
+.ffh-gate { margin-top: .6rem; display: flex; gap: .4rem; flex-wrap: wrap; }
+.ffh-gate__email {
+  flex: 1 1 220px; padding: .5rem .7rem;
+  border: 1px solid var(--ffh-border); border-radius: 8px;
+  background: transparent; color: inherit; font: inherit;
+}
+.ffh-gate__email:focus { outline: 2px solid var(--ffh-accent); outline-offset: 1px; }
+.ffh-gate__msg { width: 100%; font-size: .85rem; color: var(--ffh-muted); }
+.ffh-gate__msg.is-ok { color: #2ecc9a; }
+.ffh-gate__msg.is-error { color: #ff6b6b; }
