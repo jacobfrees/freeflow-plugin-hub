@@ -1,27 +1,34 @@
-# freeflow-plugin-hub
+# Freer Plugin Hub
 
-WordPress plugin distribution hub: plugins grid, per-plugin landing pages, signed ZIP downloads, and a self-hosted update channel.
+One dashboard for the whole [Freer Stack](https://github.com/jacobfrees/freer-stack).
 
-**License:** GNU GPL v2 or later. Free, open source, no subscription, no lock-in — your data stays on your own WordPress site.
+The Plugin Hub is the command center that makes the Freer plugins feel like one product instead of five strangers. It unifies installation, updates, settings, and health across Freer Courses, Freer Reviews, Freer Polls, and Freer Community Sync.
 
-## Install
+> **Note:** The Plugin Hub is distributed from GitHub, not the WordPress Plugin Directory, so it can act as a central installer and dashboard for the stack.
 
-1. Download the latest `freeflow-plugin-hub.zip` from [jacobfrees.com/plugins/freeflow-plugin-hub/](https://jacobfrees.com/plugins/freeflow-plugin-hub/).
-2. In WordPress admin go to **Plugins → Add New → Upload Plugin**, upload the zip, then **Install Now** and **Activate**.
+## What it does
 
-## Auto-updates
+- **Unified dashboard.** One settings screen for every Freer plugin.
+- **Cross-plugin wiring.** Course completion, poll votes, and reviews can feed into roles elsewhere in the stack.
+- **3-click setup wizards.** Spin up a course, review system, or poll group in minutes.
+- **Centralized updates.** Update all Freer plugins from one place.
+- **Showcase tab.** Docs, tutorials, and guides that make the stack easy to learn.
 
-Plugins distributed here can self-update from [jacobfrees.com](https://jacobfrees.com) over the FreeFlow Plugin Hub update channel.
+## Installation
 
-## Development
+1. Download the latest release from this repo and upload `freer-plugin-hub` to `/wp-content/plugins/`.
+2. Activate through the Plugins screen.
+3. Run the hub, and let it detect and wire up your other Freer plugins.
 
-- Main plugin file: `freeflow-plugin-hub.php` (folder `freeflow-plugin-hub`).
-- Build a distributable zip from the repo root:
+## Requirements
 
-```bash
-zip -r freeflow-plugin-hub.zip . -x "*.git*"
-```
+- WordPress 5.0+
+- PHP 7.2+
 
-## Contributing
+## License
 
-Open source, GPL-2.0. Feel free to fork, patch, and open a PR.
+GPLv2 or later. Free to use, modify, and share.
+
+---
+
+**Vision in Motion — Evolve Ourselves.**
